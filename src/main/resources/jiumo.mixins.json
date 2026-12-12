@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.immortaladdon.jiumo.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "JmShopPriceMixin",
+    "JmCoinMixin",
+    "JmOrderGuardCapabilityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

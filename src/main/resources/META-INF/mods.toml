@@ -1,0 +1,39 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="jiumo"
+version="1.20.1-0.1.0"
+displayName="酒诡 DLC"
+authors="WorkBuddy"
+description='''酒诡 The Femme：醉酒度爆槽前降醉，用烛火和挚爱烙印把命留在牌桌上。
+1 个职业、3 条专属天赋、7 条通用天赋、6 张酒诡卡、9 个自定义状态。
+适用：Minecraft 1.20.1 / Forge 47.4.23 / 永生公测 1.3-hotfix1。'''
+
+[[dependencies.jiumo]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.jiumo]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.jiumo]]
+    modId="immortal"
+    mandatory=true
+    versionRange="[1.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.jiumo]]
+    modId="immortal_dlc"
+    mandatory=true
+    versionRange="[2.7.0,)"
+    ordering="AFTER"
+    side="BOTH"
